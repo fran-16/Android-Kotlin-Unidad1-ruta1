@@ -1,0 +1,11 @@
+// PROBLEMA 5
+// Pregunta:
+// ¿Por qué no se realiza la suma correctamente y cómo corregirlo?
+
+fun main() {
+    val baseSalary = 5000
+    val bonusAmount = 1000
+    val totalSalary = baseSalary + bonusAmount
+
+    println("Congratulations for your bonus! You will receive a total of $totalSalary (additional bonus).")
+}
